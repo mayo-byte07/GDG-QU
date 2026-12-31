@@ -86,8 +86,6 @@ export default function StudentSignIn() {
       setError("Please enter your email address.");
       return;
     }
-  const reset = () => {
-    if (!email.trim()) { setError("Enter your email first."); return; }
     run(async () => {
       const resetRedirect = new URL(
         "/reset-password",
@@ -324,22 +322,6 @@ export default function StudentSignIn() {
       </div>
     </main>
   );
-  return <main className="student-auth">
-    <section className="student-auth-card">
-      <img src={gdgLogo} alt="GDG on Campus Quantum University" />
-      <h1>{mode === "signin" ? "Sign in" : "Create an account"}</h1>
-      <p>Access your GDG QU dashboard, certificates and achievements.</p>
-      <form onSubmit={submit}>
-        <label>Email address<input type="email" autoComplete="email" required value={email} onChange={e => setEmail(e.target.value)} /></label>
-        <label>Password<input type="password" autoComplete={mode === "signin" ? "current-password" : "new-password"} required minLength={6} value={password} onChange={e => setPassword(e.target.value)} /></label>
-        {mode === "signin" && <button className="student-auth-text" type="button" disabled={busy} onClick={reset}>Forgot password?</button>}
-        <button className="student-auth-submit" disabled={busy || loading}>{busy ? "Please wait…" : mode === "signin" ? "Sign in" : "Sign up"}</button>
-      </form>
-      {error && <p role="alert" className="student-auth-error">{error}</p>}
-      {message && <p role="status">{message}</p>}
-      <p className="student-auth-switch">{mode === "signin" ? "New to GDG QU?" : "Already have an account?"} <button className="student-auth-text" onClick={switchMode}>{mode === "signin" ? "Sign up" : "Sign in"}</button></p>
-    </section>
-  </main>;
 }
 
 export function ResetStudentPassword() {

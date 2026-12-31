@@ -24,7 +24,8 @@ const teamMembers = [
     badge: "Organizer",
     bio: "Quantum University",
     fullBio: "Organizer at GDG on Campus, Quantum University.",
-    skills: [],
+    skills: ["Web Development", "App Development  ", "UI/UX Design"],
+    education: "B.Tech in Computer Science and Engineering , 3rd Year",
     social: emptySocialLinks(),
   },
   {
@@ -36,7 +37,8 @@ const teamMembers = [
     badge: "Organizer",
     bio: "Quantum University",
     fullBio: "Organizer at GDG on Campus, Quantum University.",
-    skills: [],
+    skills: ["Web Development", "App Development  ", "UI/UX Design"],
+    education: "B.Tech in Computer Science and Engineering , 3rd Year",
     social: emptySocialLinks(),
   },
   {
@@ -48,7 +50,8 @@ const teamMembers = [
     badge: "Core Team",
     bio: "Quantum University",
     fullBio: "Core team member at GDG on Campus, Quantum University.",
-    skills: [],
+    skills: ["Data Science", "Machine Learning", "Web Development"],
+    education: "B.Tech in Computer Science and Engineering , 2nd Year",
     social: emptySocialLinks(),
   },
   {
@@ -60,7 +63,8 @@ const teamMembers = [
     badge: "Core Team",
     bio: "Quantum University",
     fullBio: "Core team member at GDG on Campus, Quantum University.",
-    skills: [],
+    skills: ["Django", "Python", "Full Stack Development"],
+    education: "B.Tech in Computer Science and Engineering , 2nd Year",
     social: emptySocialLinks(),
   },
   {
@@ -72,7 +76,8 @@ const teamMembers = [
     badge: "Graphics Lead",
     bio: "Quantum University Roorkee",
     fullBio: "Graphics Lead at GDG on Campus, Quantum University Roorkee.",
-    skills: [],
+    skills: ["Data science"],
+    education: "B.Tech in Computer Science and Engineering , 3rd Year",
     social: emptySocialLinks(),
   },
   {
@@ -84,7 +89,8 @@ const teamMembers = [
     badge: "Core Team",
     bio: "Quantum University",
     fullBio: "Core team member at GDG on Campus, Quantum University.",
-    skills: [],
+    skills: ["web development"],
+    education: "B.Tech in Computer Science and Engineering , 2nd Year",
     social: emptySocialLinks(),
   },
   {
@@ -96,7 +102,8 @@ const teamMembers = [
     badge: "Core Team",
     bio: "Quantum University",
     fullBio: "Core team member at GDG on Campus, Quantum University.",
-    skills: [],
+    skills: ["web development", "game development"],
+    education: "B.Tech in Computer Science and Engineering , 2nd Year",
     social: emptySocialLinks(),
   },
   {
@@ -108,7 +115,8 @@ const teamMembers = [
     badge: "Core Team",
     bio: "Quantum University Roorkee",
     fullBio: "Core team member at GDG on Campus, Quantum University Roorkee.",
-    skills: [],
+    education: "B.Tech in Computer Science and Engineering , 2nd Year",
+    skills: ["Cyber Security", "Web Development", "App Development"],
     social: emptySocialLinks(),
   },
   {
@@ -120,7 +128,8 @@ const teamMembers = [
     badge: "Core Team",
     bio: "Quantum University",
     fullBio: "Core team member at GDG on Campus, Quantum University.",
-    skills: [],
+    education: "B.Tech in Computer Science and Engineering , 2nd Year",
+    skills: ["game development", "web development"],
     social: emptySocialLinks(),
   },
 ];

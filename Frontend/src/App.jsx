@@ -12,12 +12,14 @@ import CertificateAdmin, { CertificateLogin } from "./Pages/CertificateAdmin";
 import CertificateVerification from "./Pages/CertificateVerification";
 import StudentCommunity from "./Pages/StudentCommunity";
 import StudentSignIn, { ResetStudentPassword } from "./Pages/StudentSignIn";
+import RouteLoader from "./Components/loader/RouteLoader";
 
 //TODO: Modularize the whole thing later
 function App() {
   return (
     <AuthProvider>
       <Router>
+        <RouteLoader />
         <Routes>
           {/* Main Routes */}
           <Route element={<MainLayout />}>
